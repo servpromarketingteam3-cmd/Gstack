@@ -13,3 +13,4 @@ out/
 # Editor
 .DS_Store
 *.swp
+.gstack/
